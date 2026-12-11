@@ -89,3 +89,6 @@ uv run mtool /path/to/model.xml
 - **Ubuntu**：Noto Sans CJK，不存在时回退到 Droid Sans Fallback。
 
 未找到任何候选字体时，界面中文会显示为问号，请安装上述任意一款字体后重试。
+
+## author
+    2026.12.1 by Wang Xuxing
